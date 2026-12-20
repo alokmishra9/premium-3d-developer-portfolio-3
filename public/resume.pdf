@@ -1,0 +1,73 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3812 >>
+stream
+0.031 0.035 0.051 rg 0 742 612 100 re f
+0.545 0.361 0.965 rg 0 740 612 2 re f
+BT 0.96 0.96 0.97 rg /F2 27 Tf 1 0 0 1 48 800 Tm (ALOK MISHRA) Tj ET
+BT 0 0.831 1 rg /F1 11.5 Tf 1 0 0 1 48 778 Tm (Creative Developer  |  Frontend Developer  |  Java Developer  |  AI Enthusiast) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.5 Tf 1 0 0 1 48 760 Tm (India  ·  github.com/alokmishra9  ·  linkedin.com/in/alok-mishra09) Tj ET
+BT 0.545 0.361 0.965 rg /F2 12 Tf 1 0 0 1 48 712 Tm (PROFILE) Tj ET
+0.545 0.361 0.965 RG 0.75 w 48 706 m 564 706 l S
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 688 Tm (Developer passionate about building immersive digital experiences and intelligent applications.) Tj ET
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 673 Tm (I combine frontend engineering, backend development, modern UI/UX and AI technologies to turn) Tj ET
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 658 Tm (ideas into functional digital products.) Tj ET
+BT 0.545 0.361 0.965 rg /F2 12 Tf 1 0 0 1 48 639 Tm (EDUCATION) Tj ET
+0.545 0.361 0.965 RG 0.75 w 48 633 m 564 633 l S
+BT 0.96 0.96 0.97 rg /F2 10.5 Tf 1 0 0 1 48 615 Tm (BCA - Bachelor of Computer Applications) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.3 Tf 1 0 0 1 48 601 Tm (Axis Institute of Higher Education, CSJMU) Tj ET
+BT 0.545 0.361 0.965 rg /F2 12 Tf 1 0 0 1 48 581 Tm (EXPERIENCE & CERTIFICATIONS) Tj ET
+0.545 0.361 0.965 RG 0.75 w 48 575 m 564 575 l S
+BT 0.96 0.96 0.97 rg /F2 10.5 Tf 1 0 0 1 48 557 Tm (Web Development Intern - Prodesk IT & Engineering Services) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.3 Tf 1 0 0 1 48 543 Tm (Industry experience building web interfaces in a professional engineering environment.) Tj ET
+BT 0.96 0.96 0.97 rg /F2 10.5 Tf 1 0 0 1 48 523 Tm (Data Analytics Certificate - TCS) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.3 Tf 1 0 0 1 48 509 Tm (Certified learning in data analytics.) Tj ET
+BT 0.545 0.361 0.965 rg /F2 12 Tf 1 0 0 1 48 489 Tm (TECHNICAL SKILLS) Tj ET
+0.545 0.361 0.965 RG 0.75 w 48 483 m 564 483 l S
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 465 Tm (Frontend:  HTML5, CSS3, JavaScript, React, Tailwind CSS) Tj ET
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 450 Tm (Backend:  Java, C#, ASP.NET Core, Spring Boot) Tj ET
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 435 Tm (Database:  MySQL, SQL Server) Tj ET
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 420 Tm (Tools:  Git, GitHub, VS Code, Figma) Tj ET
+BT 0.85 0.85 0.88 rg /F1 9.8 Tf 1 0 0 1 48 405 Tm (AI & Emerging Tech:  AI Integration, Prompt Engineering, Google AI Studio, AI-assisted development) Tj ET
+BT 0.545 0.361 0.965 rg /F2 12 Tf 1 0 0 1 48 384 Tm (FEATURED PROJECTS) Tj ET
+0.545 0.361 0.965 RG 0.75 w 48 378 m 564 378 l S
+BT 0.96 0.96 0.97 rg /F2 10.5 Tf 1 0 0 1 48 360 Tm (QuickBite - College Cafeteria Ordering System) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.3 Tf 1 0 0 1 48 346 Tm (HTML, CSS, JavaScript - cafeteria listings, interactive menu, ordering, checkout, login/signup.) Tj ET
+BT 0.96 0.96 0.97 rg /F2 10.5 Tf 1 0 0 1 48 326 Tm (MediKit - Medicine Delivery & AI Pharmacist Concept) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.3 Tf 1 0 0 1 48 312 Tm (HTML, CSS, JavaScript, Tailwind CSS, AI integration concepts - medicine discovery and delivery UX.) Tj ET
+BT 0.96 0.96 0.97 rg /F2 10.5 Tf 1 0 0 1 48 292 Tm (Hindustan Ayurvedic Commodities - EmployeeHub) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.3 Tf 1 0 0 1 48 278 Tm (ASP.NET Core MVC, C#, MySQL - HR dashboard, employee management, database integration.) Tj ET
+BT 0.96 0.96 0.97 rg /F2 10.5 Tf 1 0 0 1 48 258 Tm (Banda Mart - Multi-Role E-Commerce Platform) Tj ET
+BT 0.57 0.58 0.63 rg /F1 9.3 Tf 1 0 0 1 48 244 Tm (Java, Spring Boot, MySQL - admin, agency holder, retailer and customer workflows.) Tj ET
+BT 0.57 0.58 0.63 rg /F1 8.5 Tf 1 0 0 1 48 54 Tm (Portfolio and project work: github.com/alokmishra9  ·  Connect: linkedin.com/in/alok-mishra09) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004114 00000 n 
+0000004184 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4259
+%%EOF
